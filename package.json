@@ -2,10 +2,10 @@
     "name": "atick.dev",
     "devDependencies": {
         "@biomejs/biome": "2.6.9",
-        "@tailwindcss/vite": "4.3.3",
+        "@tailwindcss/vite": "4.3.5",
         "@types/bun": "latest",
         "astro": "7.4.13",
-        "tailwindcss": "4.3.3",
+        "tailwindcss": "4.3.5",
         "typescript": "7.0.2"
     },
     "private": true,
