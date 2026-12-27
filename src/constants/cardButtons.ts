@@ -33,14 +33,7 @@ export interface ButtonConfig {
 }
 
 export type LinkType =
-    | 'github'
-    | 'download'
-    | 'web'
-    | 'use'
-    | 'youtube'
-    | 'pdf'
-    | 'online'
-    | 'dataset';
+    'github' | 'download' | 'web' | 'use' | 'youtube' | 'pdf' | 'online' | 'dataset';
 
 /**
  * Button configurations for different link types.
